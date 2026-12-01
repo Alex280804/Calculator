@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Alexander M\u00F6tzl\\APEC2\\INF\\Calculator\\Calculator\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7D5A0057-732D-4A4E-8D5B-4CB1443A3BBB}|Calculator.csproj|c:\\alexander m\u00F6tzl\\apec2\\inf\\calculator\\calculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7D5A0057-732D-4A4E-8D5B-4CB1443A3BBB}|Calculator.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F817A2FE-88E3-3460-E768-EDE46A78B465}|Calculator.csproj|c:\\alexander m\u00F6tzl\\apec2\\inf\\calculator\\calculator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F817A2FE-88E3-3460-E768-EDE46A78B465}|Calculator.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7D5A0057-732D-4A4E-8D5B-4CB1443A3BBB}|Calculator.csproj|c:\\alexander m\u00F6tzl\\apec2\\inf\\calculator\\calculator\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7D5A0057-732D-4A4E-8D5B-4CB1443A3BBB}|Calculator.csproj|solutionrelative:calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F817A2FE-88E3-3460-E768-EDE46A78B465}|Calculator.csproj|c:\\alexander m\u00F6tzl\\apec2\\inf\\calculator\\calculator\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F817A2FE-88E3-3460-E768-EDE46A78B465}|Calculator.csproj|solutionrelative:calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,8 +18,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -28,7 +32,7 @@
               "RelativeDocumentMoniker": "Calculator.cs",
               "ToolTip": "C:\\Alexander M\u00F6tzl\\APEC2\\INF\\Calculator\\Calculator\\Calculator.cs",
               "RelativeToolTip": "Calculator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-27T14:42:39.863Z",
               "EditorCaption": "",
@@ -42,7 +46,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Alexander M\u00F6tzl\\APEC2\\INF\\Calculator\\Calculator\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAcAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-27T14:25:45.434Z",
               "EditorCaption": "",
