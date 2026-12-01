@@ -28,6 +28,7 @@ public class Program
         }
 
         Console.WriteLine("= " + result);
+        Console.ReadKey();
     }
 
 }
