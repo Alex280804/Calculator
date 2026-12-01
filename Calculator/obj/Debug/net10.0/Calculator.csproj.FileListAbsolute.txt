@@ -1,0 +1,17 @@
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\bin\Debug\net10.0\Calculator.exe
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\bin\Debug\net10.0\Calculator.deps.json
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\bin\Debug\net10.0\Calculator.runtimeconfig.json
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\bin\Debug\net10.0\Calculator.runtimeconfig.dev.json
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\bin\Debug\net10.0\Calculator.dll
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\bin\Debug\net10.0\Calculator.pdb
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\obj\Debug\net10.0\Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\obj\Debug\net10.0\Calculator.AssemblyInfoInputs.cache
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\obj\Debug\net10.0\Calculator.AssemblyInfo.cs
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\obj\Debug\net10.0\Calculator.csproj.CoreCompileInputs.cache
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\obj\Debug\net10.0\Calculator.sourcelink.json
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\obj\Debug\net10.0\Calculator.dll
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\obj\Debug\net10.0\refint\Calculator.dll
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\obj\Debug\net10.0\Calculator.pdb
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\obj\Debug\net10.0\Calculator.genruntimeconfig.cache
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\obj\Debug\net10.0\ref\Calculator.dll
+C:\Alexander Mötzl\APEC2\INF\Calculator\Calculator\obj\Debug\net10.0\Calculator.csproj.Up2Date
