@@ -24,7 +24,17 @@ namespace Calculator
 
         public double Division(double number1, double number2)
         {
-            return number1 / number2;
+            if (number2 <= 0)
+            {
+                Console.WriteLine("Division by zero");
+                return 0;
+            }
+            else
+            {
+                return number1 / number2;
+            }
+            
+            
         }
 
 
